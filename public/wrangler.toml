@@ -1,0 +1,10 @@
+
+name = "k-sports-news"
+compatibility_date = "2026-12-24"
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "k-sports-news-db"
+database_id = "ضع-معرف-قاعدة-البيانات-هنا"
+migrations_dir = "migrations"
