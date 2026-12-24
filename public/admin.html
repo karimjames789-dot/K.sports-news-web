@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لوحة تحكم K SPORTS NEWS</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">K <span>SPORTS</span> NEWS</div>
+    <div>لوحة التحكم الإدارية</div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>إدارة الأخبار الرياضية</h1>
+      <p>انشر أخبارك وتابع المحتوى المنشور على الموقع.</p>
+    </section>
+
+    <section class="news-card" style="padding:25px">
+      <h2>تسجيل دخول الإدارة</h2>
+      <input id="password" type="password" placeholder="كلمة مرور الإدارة">
+      <button id="login">دخول</button>
+      <p id="loginMessage"></p>
+    </section>
+
+    <section id="dashboard" hidden>
+      <h2>نشر خبر جديد</h2>
+      <form id="newsForm" class="news-card" style="padding:25px">
+        <input id="title" placeholder="عنوان الخبر" required>
+        <select id="category">
+          <option>كرة القدم</option>
+          <option>أخبار عالمية</option>
+          <option>أخبار محلية</option>
+          <option>رياضات أخرى</option>
+        </select>
+        <textarea id="content" placeholder="اكتب تفاصيل الخبر" required></textarea>
+        <button type="submit">نشر الخبر</button>
+        <p id="message"></p>
+      </form>
+      <h2>الأخبار المنشورة</h2>
+      <div id="news"></div>
+    </section>
+  </main>
+
+  <script src="/admin.js"></script>
+</body>
+</html>
