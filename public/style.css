@@ -1,0 +1,152 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #071426;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.top {
+  padding: 25px 6%;
+  background: #101f35;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.brand span {
+  color: #e63946;
+}
+
+.tagline {
+  color: #b9c6d8;
+}
+
+.nav {
+  background: #172b45;
+  padding: 16px 6%;
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  color: #e63946;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: 30px auto;
+}
+
+.hero {
+  background: linear-gradient(120deg, #153b67, #071426);
+  border-right: 5px solid #e63946;
+  border-radius: 15px;
+  padding: 55px 35px;
+  margin-bottom: 45px;
+}
+
+.live {
+  color: #ff5663;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 6vw, 55px);
+  margin: 22px 0;
+  line-height: 1.4;
+}
+
+.hero p {
+  color: #c4d2e3;
+  line-height: 2;
+  margin-bottom: 25px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #e63946;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+h2 {
+  border-right: 4px solid #e63946;
+  padding-right: 12px;
+  margin-bottom: 25px;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.news-card {
+  background: #14263d;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #263b55;
+}
+
+.news-image {
+  background: #203c5d;
+  height: 150px;
+  display: grid;
+  place-items: center;
+  font-size: 55px;
+}
+
+.news-content {
+  padding: 20px;
+}
+
+.category {
+  color: #ff5966;
+  font-size: 12px;
+}
+
+.news-content h3 {
+  margin: 12px 0;
+}
+
+.news-content p {
+  color: #b9c6d8;
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  background: #101f35;
+  margin-top: 60px;
+}
+
+footer p {
+  color: #9eafc4;
+  margin-top: 12px;
+}
